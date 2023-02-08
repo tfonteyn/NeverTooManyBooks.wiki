@@ -5,6 +5,13 @@
 
 - If you have no need for any specific fields, go to "Settings", scroll down to the advanced section, and select "Field Visibility". The lending-facility can also be enabled/disabled in this section.
 
+### Importing from Book Catalogue
+
+Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
+Just use any app which can open tar files and save zip files.
+When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
+Preference and style files cannot be imported; don't add them (they will be ignored).
+
 ### Network issues:
 
 - This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
