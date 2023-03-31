@@ -5,6 +5,8 @@
 
 - If you have no need for any specific fields, go to "Settings", scroll down to the advanced section, and select "Field Visibility". The lending-facility can also be enabled/disabled in this section.
 
+- ISBN versus Barcode: All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
+
 ### Importing from Book Catalogue
 
 Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
