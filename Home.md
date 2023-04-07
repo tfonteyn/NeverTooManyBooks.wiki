@@ -14,10 +14,10 @@ There is A LOT of customization possible. I'll add examples here as and when I g
 Note that styles are set for each bookshelf. So you can sort/style each bookshelf individually.
 
 ### All styles versus Preferred Styles.
-By default no styles are _preferred_ and the styles option menu (icons in the taskbar of the main screen) will show all of them.
+By default no styles are _preferred_ and the styles option menu (icons in the task-bar of the main screen) will show all of them.
 Once you add/modify a style, it will be flagged as _preferred_.
 Open the menu panel and select "Booklist styles" (read the 'tip').
-Select or deselect styles (using the checkbox on each row) and move them up/down with the "2-bars" icon button.
+Select or deselect styles (using the check-box on each row) and move them up/down with the "2-bars" icon button.
 Selected styles are _preferred_ and will show in the options menu providing a shorted/easier menu.
 The _greyed_ row will be the actual selected style; which obviously you can change on the book list using the options menu again .
 
@@ -40,7 +40,7 @@ Preference and style files cannot be imported; don't add them (they will be igno
 
 - This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
 
-- Slow network access? Adjust timeouts for individual web-sites: "Settings", under the "Search" category, select "More...".
+- Slow network access? Adjust time-outs for individual web-sites: "Settings", under the "Search" category, select "More...".
 
 ## Calibre
 - To install the optional [Calibre](https://calibre-ebook.com/) code which provides Virtual Library support,
@@ -48,7 +48,7 @@ see [Calibre AJAX extension](https://github.com/tfonteyn/NeverTooManyBooks/blob/
 
 ## Known issues
 
-- The node-management, i.e. storing the tree-state of the nodes in the booklist is by design not foolproof. The nodes 'expanded' flag WILL get out of sync with  the display from time to time. There are no plans to fix this for now as the foolproof solution would take far to much disk space.
+- The node-management, i.e. storing the tree-state of the nodes in the booklist is by design not foolproof. The nodes 'expanded' flag WILL get out of sync with  the display from time to time. There are no plans to fix this for now as the foolproof solution would take far to much disk space. This will auto-correct if you tap a row once or twice (or use the "Clear the node state" in the options menu on the bookshelf and styles edit screens.)
 
 
 
