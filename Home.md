@@ -1,27 +1,49 @@
-### First time users
+## First time users
 - Update the Amazon URL used for searches to your local/preferred one by going to "Settings", under the "Search" category, select "More..." then "Amazon" and update the URL. Make sure it's a fully valid URL including the https part.
 
-- You should configure the list of search-sites (search-engines) to reflect your usual book-genre. Go to "Settings", under the "Search" category, "Websites". Enable/disable and move them up or down the priority list. This can also be adjusted on-the-fly on search-screens.
+- You should configure the list of search-sites (search-engines) to reflect your usual book-genre. Go to "Settings", under the "Search" category, "Websites". Enable/disable and move them up or down the priority list. This can also be adjusted on-the-fly on search-screens from their 'options' menus.
 
 - If you have no need for any specific fields, go to "Settings", scroll down to the advanced section, and select "Field Visibility". The lending-facility can also be enabled/disabled in this section.
 
 - ISBN versus Barcode: All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
 
-### Importing from Book Catalogue
+## Styles
+Styles are a very powerful way of customizing the main book list. Access them from the main menu panel "Booklist Styles".
+There are two types: "Built-in" and "User-defined". You cannot change a built-in style. Instead you duplicate it, give it a custom name and edit that copy.
+There is A LOT of customization possible. I'll add examples here as and when I get specific questions, but the best thing is just to experiment with them.
+Note that styles are set for each bookshelf. So you can sort/style each bookshelf individually.
+
+### All styles versus Preferred Styles.
+By default no styles are _preferred_ and the styles option menu (icons in the taskbar of the main screen) will show all of them.
+Once you add/modify a style, it will be flagged as _preferred_.
+Open the menu panel and select "Booklist styles" (read the 'tip').
+Select or deselect styles (using the checkbox on each row) and move them up/down with the "2-bars" icon button.
+Selected styles are _preferred_ and will show in the options menu providing a shorted/easier menu.
+The _greyed_ row will be the actual selected style; which obviously you can change on the book list using the options menu again .
+
+### Show a book in the list under all of its authors.
+Suppose you added a book with 2 or more authors. By default you will only see the primary author in the book list.
+Open the menu panel and select "Booklist styles" (read the 'tip').
+If you haven't done this before, the top one is the default "Author, Series". Either long-click or use the menu button on the row (3-dots) and choose 'duplicate'. Modify the name to something that suits you. Click OK and read the 'tip'.
+Scroll down... to the setting: "Show books with multiple authors"
+Switch that ON and you get "under each owner".
+When returning to the booklist, you will now see all authors on individual rows, and that single book will appear once under each.
+
+## Importing from Book Catalogue
 
 Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
 Just use any app which can open tar files and save zip files.
 When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
 Preference and style files cannot be imported; don't add them (they will be ignored).
 
-### Network issues
+## Network issues
 
 - This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
 
 - Slow network access? Adjust timeouts for individual web-sites: "Settings", under the "Search" category, select "More...".
 
-### Advanced
-- To install the optional Calibre code which provides Virtual Library support,
+## Calibre
+- To install the optional [Calibre](https://calibre-ebook.com/) code which provides Virtual Library support,
 see [Calibre AJAX extension](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/sync/calibre/ajax_additions.py)
 
 
