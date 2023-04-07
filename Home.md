@@ -46,6 +46,10 @@ Preference and style files cannot be imported; don't add them (they will be igno
 - To install the optional [Calibre](https://calibre-ebook.com/) code which provides Virtual Library support,
 see [Calibre AJAX extension](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/sync/calibre/ajax_additions.py)
 
+## Known issues
+
+- The node-management, i.e. storing the tree-state of the nodes in the booklist is by design not foolproof. The nodes 'expanded' flag WILL get out of sync with  the display from time to time. There are no plans to fix this for now as the foolproof solution would take far to much disk space.
+
 
 
 
