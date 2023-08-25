@@ -18,7 +18,7 @@ By default no styles are _preferred_ and the styles option menu (icons in the ta
 Once you add/modify a style, it will be flagged as _preferred_.
 Open the menu panel and select "Booklist styles" (read the 'tip').
 Select or deselect styles (using the check-box on each row) and move them up/down with the "2-bars" icon button.
-Selected styles are _preferred_ and will show in the options menu providing a shorted/easier menu.
+Selected styles are _preferred_ and will show in the options menu providing a shorter/easier menu.
 The _greyed_ row will be the actual selected style; which obviously you can change on the book list using the options menu again .
 
 ### Show a book in the list under all of its authors.
