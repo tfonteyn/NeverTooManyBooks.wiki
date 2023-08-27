@@ -1,11 +1,16 @@
 # First time users
-- Update the Amazon URL used for searches to your local/preferred one by going to "Settings", under the "Search" category, select "More..." then "Amazon" and update the URL. Make sure it's a fully valid URL including the https part.
 
-- You should configure the list of search-sites (search-engines) to reflect your usual book-genre. Go to "Settings", under the "Search" category, "Websites". Enable/disable and move them up or down the priority list. This can also be adjusted on-the-fly on search-screens from their 'options' menus.
+- You should configure the list of search-sites (data sources for searches) to reflect your usual book-genre. Go to "Settings", under the "Search" category, "Websites". Enable/disable and move them up or down the priority list. This can also be adjusted at any time on search-screens from their options-menu.
 
-- If you have no need for any specific fields, go to "Settings", scroll down to the advanced section, and select "Field Visibility". The lending-facility can also be enabled/disabled in this section.
+- From the same "Websites" screen, tap the settings icon on top of the page, and on the next page choose "Amazon" and update the Amazon URL used for searches to your local/preferred site. Make sure it's a fully valid URL including the **https://** part.
 
-- ISBN versus Barcode: All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
+- If you have no need for any specific fields, go to "Settings", scroll down to the "Advanced" section, and select "Field Visibility" and disabled any fields you don't care about. 
+
+- The lending-facility can also be enabled/disabled in the "Advanced" section.
+
+# ISBN versus Barcode
+
+All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
 
 # Styles
 Styles are a very powerful way of customizing the main book list. Access them from the main menu panel "Booklist Styles".
