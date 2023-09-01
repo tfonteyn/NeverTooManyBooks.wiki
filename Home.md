@@ -8,10 +8,6 @@
 
 - The lending-facility can also be enabled/disabled in the "Advanced" section.
 
-# ISBN versus Barcode
-
-All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
-
 # Styles
 Styles are a very powerful way of customizing the main book list. Access them from the main menu panel "Booklist Styles".
 There are two types: "Built-in" and "User-defined". You cannot change a built-in style. Instead you duplicate it, give it a custom name and edit that copy.
@@ -34,6 +30,19 @@ Scroll down... to the setting: "Show books with multiple authors"
 Switch that ON and you get "under each owner".
 When returning to the booklist, you will now see all authors on individual rows, and that single book will appear once under each.
 
+# ISBN versus Barcode
+
+All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
+
+# Using the "Synchronize deleted books" option during import.
+
+Starting in 4.5.0, each time you delete a book its internal unique identifier is stored in a "deleted-books" list. This allows using 2 or more devices to properly synchronize such deletions.
+But this also means that when you delete a book inadvertently, and restore a previous backup, it will **stay** deleted even after the import.
+To prevent this and force the import of such a deleted book, two manual steps are needed:
+- Go to "Settings", scroll to the bottom, and select "Maintenance". From the menu, select "Clear the deleted books history"
+- Go to "Import", select the file/backup you want to import, and make sure to **disable** "Synchronize deleted books" before starting the import.
+A future version will simplify this.
+
 # Importing from Book Catalogue
 
 Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
@@ -50,6 +59,13 @@ Cleans up some temporary files: logs, upgrade backup files and any orphaned cove
 
 #### Clear the node state for all lists
 Each bookshelf/style will store the state of the nodes in the displayed book-list, i.e. which nodes are collapsed or expanded. This option clears/resets that state globally.
+
+#### Synchronize deleted books
+All books will be checked versus the stored identifiers for previously deleted books and removed as needed.
+This uses the same process as what can be done during an import with the "Synchronize deleted books" option.
+
+#### Clear the deleted books history
+Remove all information about previously deleted books. This will allow the import/restore of a previously deleted book without automatically removing it again.
 
 #### Rebuild Full Text Search (FTS) data
 Not normally needed, it will clear and rebuild the entire local search-data
