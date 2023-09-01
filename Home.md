@@ -28,13 +28,15 @@ Open the menu panel and select "Booklist styles" (read the 'tip').
 If you haven't done this before, the top one is the default "Author, Series". Either long-click or use the menu button on the row (3-dots) and choose 'duplicate'. Modify the name to something that suits you. Click OK and read the 'tip'.
 Scroll down... to the setting: "Show books with multiple authors"
 Switch that ON and you get "under each owner".
-When returning to the booklist, you will now see all authors on individual rows, and that single book will appear once under each.
+When returning to the book-list, you will now see all authors on individual rows, and that single book will appear once under each.
 
-# ISBN versus Barcode
+# FAQ
+
+## ISBN versus Barcode
 
 All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
 
-# Using the "Synchronize deleted books" option during import.
+## Using the "Synchronize deleted books" option during import.
 
 Starting in 4.5.0, each time you delete a book its internal unique identifier is stored in a "deleted-books" list. This allows using 2 or more devices to properly synchronize such deletions.
 But this also means that when you delete a book inadvertently, and restore a previous backup, it will **stay** deleted even after the import.
@@ -43,12 +45,17 @@ To prevent this and force the import of such a deleted book, two manual steps ar
 - Go to "Import", select the file/backup you want to import, and make sure to **disable** "Synchronize deleted books" before starting the import.
 A future version will simplify this.
 
-# Importing from Book Catalogue
+## Importing from Book Catalogue
 
 Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
 Just use any app which can open tar files and save zip files.
 When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
 Preference and style files cannot be imported; don't add them (they will be ignored).
+
+## Network issues
+
+- This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
+- Slow network access? Adjust time-outs for individual web-sites: "Settings/Websites", and tap the settings button on the top of the screen.
 
 # Maintenance (last option in the Settings)
 #### Reset tips
@@ -79,11 +86,7 @@ and should only be used if requested to do so in a github issue.
 When reporting an issue on github it's recommended to **first** generate a bug-report with the options "logs" and "preferences".
 A zip file will be generated which you then should attach to your issue on github.
 
-# Network issues
 
-- This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
-
-- Slow network access? Adjust time-outs for individual web-sites: "Settings", under the "Search" category, select "More...".
 
 # Calibre
 - To install the optional [Calibre](https://calibre-ebook.com/) code which provides Virtual Library support,
@@ -91,7 +94,7 @@ see [Calibre AJAX extension](https://github.com/tfonteyn/NeverTooManyBooks/blob/
 
 # Known issues
 
-- The node-management, i.e. storing the tree-state of the nodes in the booklist is by design not foolproof. The nodes 'expanded' flag WILL get out of sync with  the display from time to time. There are no plans to fix this for now as the foolproof solution would take far to much disk space. This will auto-correct if you tap a row once or twice (or use the "Clear the node state" in the options menu on the bookshelf and styles edit screens.)
+- The node-management, i.e. storing the tree-state of the nodes in the book-list is by design not foolproof. The nodes 'expanded' flag WILL get out of sync with  the display from time to time. There are no plans to fix this for now as the foolproof solution would take far to much disk space. This will auto-correct if you tap a row once or twice (or use the "Clear the node state" in the options menu on the bookshelf and styles edit screens.)
 
 
 
