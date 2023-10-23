@@ -57,6 +57,9 @@ Preference and style files cannot be imported; don't add them (they will be igno
 - This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
 - Slow network access? Adjust time-outs for individual web-sites: "Settings/Websites", and tap the settings button on the top of the screen.
 
+## Clearing all data / starting with an empty database
+Make sure you close NeverTooManyBooks. Go to the Android system settings, and select "Apps" and navigate to the list of installed apps. Find this app, and open the details (depends on android version and device on how this is called and where exactly it is). It should have a line "Storage", click that and you should see a button "clear data" : this will clear ALL data related to the app. Careful! Then open (or install) again and it should be a clean/new install.
+
 # Maintenance (last option in the Settings)
 #### Reset tips
 Helpful tips are shown on some screens; you can disable them when read. Choose this option to re-enable all of them.
