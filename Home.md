@@ -60,6 +60,16 @@ Preference and style files cannot be imported; don't add them (they will be igno
 ## Clearing all data / starting with an empty database
 Make sure you close NeverTooManyBooks. Go to the Android system settings, and select "Apps" and navigate to the list of installed apps. Find this app, and open the details (depends on android version and device on how this is called and where exactly it is). It should have a line "Storage", click that and you should see a button "clear data" : this will clear ALL data related to the app. Careful! Then open (or install) again and it should be a clean/new install.
 
+## Generating a debug report
+- Go to "Settings".
+- Scroll to the bottom and pick "Maintenance".
+- Then pick "Debug report".
+- Generally the 'Log files' and 'Settings' should be enabled, but the database options disabled unless requested.
+- Tap "Save" to save it to your storage.
+- Rest assured: Any password you have in there will be *** out; the report is plain text if you want to inspect it first.
+- Next log an issue here in Github (second tab "Issues") and attach that report.
+
+
 # Maintenance (last option in the Settings)
 #### Reset tips
 Helpful tips are shown on some screens; you can disable them when read. Choose this option to re-enable all of them.
