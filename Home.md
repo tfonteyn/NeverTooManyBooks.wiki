@@ -45,6 +45,11 @@ To prevent this and force the import of such a deleted book, two manual steps ar
 - Go to "Import", select the file/backup you want to import, and make sure to **disable** "Synchronize deleted books" before starting the import.
 A future version will simplify this.
 
+## Why is there a manual backup option ?
+
+The data itself is backed up by the usual Android & Google services. But the cover images are excluded for the simple reason that they would likely and quickly exceed the default quotas of those backup services. Hence the need for a manual backup.
+Secondly, it's the easiest way to sync your collection between multiple device; just make a backup, and import it on the other device and vice versa.
+
 ## Importing from Book Catalogue
 
 Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
