@@ -65,6 +65,13 @@ Preference and style files cannot be imported; don't add them (they will be igno
 ## Clearing all data / starting with an empty database
 Make sure you close NeverTooManyBooks. Go to the Android system settings, and select "Apps" and navigate to the list of installed apps. Find this app, and open the details (depends on android version and device on how this is called and where exactly it is). It should have a line "Storage", click that and you should see a button "clear data" : this will clear ALL data related to the app. Careful! Then open (or install) again and it should be a clean/new install.
 
+## Android permissions.
+
+Other than (obviously) internet access to fetch book-data, you will be prompted to grant the app permission to use the camera which is needed to scan barcodes. This is all most users will need.
+
+When using the lending-functionality, there is an **optional** permission requested to access your contacts. When lending out a book, you can type in the name of the person you lend the book to, or, when granted permission, you can select from the list of your contacts.
+Keep in mind this is **only** used for this purpose, and is entirely **optional**. Please see the [the source code](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/dialogs/entities/EditLenderDialogFragment.java) for all details.
+
 ## Generating a debug report
 - Go to "Settings".
 - Scroll to the bottom and pick "Maintenance".
