@@ -72,9 +72,9 @@ Other than (obviously) internet access to fetch book-data, you will be prompted 
 When using the lending-functionality, there is an **optional** permission requested to access your contacts. When lending out a book, you can type in the name of the person you lend the book to, or, when granted permission, you can select from the list of your contacts.
 Keep in mind this is **only** used for this purpose, and is entirely **optional**. Please see the [the source code](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/dialogs/entities/EditLenderDialogFragment.java) for all details.
 
-## NeverTooManyBooks contains [ACRA](https://www.acra.ch/) - is this a tracker?
+## NeverTooManyBooks contains ACRA - is this a tracker?
 
-No. The integrated ACRA framework catches unexpected errors, retrieves [some context data and log files](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/App.java#L132) but in <strong>no</strong> circumstances sends this data anywhere. Should a fatal error occur, a dialog will be shown prompting you to save the crash-report to your <strong>local device storage</strong> only. It is then entirely up to the user to 1) log a github issue + 2) inspect or edit the crash-report, and optionally 3) upload the saved crash-report to the github issue.
+No. The integrated [ACRA](https://www.acra.ch/) framework catches unexpected errors, retrieves [some context data and log files](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/App.java#L132) but in <strong>no</strong> circumstances sends this data anywhere. Should a fatal error occur, a dialog will be shown prompting you to save the crash-report to your <strong>local device storage</strong> only. It is then entirely up to the user to 1) log a github issue + 2) inspect or edit the crash-report, and optionally 3) upload the saved crash-report to the github issue.
 
 ## Generating a debug report
 - Go to "Settings".
