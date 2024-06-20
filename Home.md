@@ -36,6 +36,14 @@ When returning to the book-list, you will now see all authors on individual rows
 
 All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
 
+## Setting read-start and read-end dates.
+
+- Either on the list or the book details screen (NOT in edit-mode), tap the "read" status button and the book will be marked "read" and the end-date will be 'today'.
+- In edit-mode for a book:
+  - tap the "read" status button and the behaviour is as above.
+  - tap "read-start-date" to select any date; this does not affect the end-date or the status
+  - tap "read-end-date" and select a date **range** "start -> finish" + the status is set to 'read'.
+
 ## Using the "Synchronize deleted books" option during import.
 
 Starting in 4.5.0, each time you delete a book its internal unique identifier is stored in a "deleted-books" list. This allows using 2 or more devices to properly synchronize such deletions.
