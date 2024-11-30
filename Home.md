@@ -30,6 +30,12 @@ Scroll down... to the setting: "Show books with multiple authors"
 Switch that ON and you get "under each owner".
 When returning to the book-list, you will now see all authors on individual rows, and that single book will appear once under each.
 
+# Filters
+
+Filters are available from the main book list screen in the options menu.
+They are set and stored on a Bookshelf, i.o.w. different bookshelves can/will have different filters. They allow you to tune which books will be shown in the current Bookshelf list.
+You can for example set a filter to only show Books in a specified format (e.g. Hardcovers), books in a specific edition (e.g. First Edition) and many more options. Filters are always combined as a logical **AND** for now.
+
 # FAQ
 
 ## ISBN versus Barcode
