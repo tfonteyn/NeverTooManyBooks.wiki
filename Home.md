@@ -10,25 +10,38 @@
 
 # Styles
 Styles are a very powerful way of customizing the main book list. Access them from the main menu panel "Booklist Styles".
-There are two types: "Built-in" and "User-defined". You cannot change a built-in style. Instead you duplicate it, give it a custom name and edit that copy.
+There are two types: "Built-in" and "User-defined". You cannot change a built-in Style. Instead you duplicate it, give it a custom name and edit that copy.
 There is A LOT of customization possible. I'll add examples here as and when I get specific questions, but the best thing is just to experiment with them.
-Note that styles are set for each bookshelf. So you can sort/style each bookshelf individually.
+Note that Styles are set for each bookshelf. So you can sort/style each bookshelf individually.
 
-### All styles versus Preferred Styles.
-By default no styles are _preferred_ and the styles option menu (icons in the task-bar of the main screen) will show all of them.
-Once you add/modify a style, it will be flagged as _preferred_.
-Open the menu panel and select "Booklist styles" (read the 'tip').
+### All Styles versus Preferred Styles.
+By default no styles are _preferred_ and the Styles option menu (icons in the task-bar of the main screen) will show all of them.
+Once you add/modify a Style, it will be flagged as _preferred_.
+Open the menu panel and select "Booklist Styles" (read the 'tip').
 Select or deselect styles (using the check-box on each row) and move them up/down with the "2-bars" icon button.
 Selected styles are _preferred_ and will show in the options menu providing a shorter/easier menu.
-The _greyed_ row will be the actual selected style; which obviously you can change on the book list using the options menu again .
+The _greyed_ row will be the actual selected Style; which obviously you can change on the book list using the options menu again.
+
+### Default Style settings versus User-defined Style settings.
+
+The defaults are used by all built-in Styles and can be modified through "Settings", scroll to the "Style" category, and select "Edit default settings".
+When you modify a Style, i.e. **clone** a Style to customize it to your individual taste/needs, you will get a copy of the default settings **at that time**. In other words, the settings are **copied** and **not** inherited. Modifying a default **will** affect all built-in Styles, but will **not** affect already created User-defined Styles.
 
 ### Show a book in the list under all of its authors.
 Suppose you added a book with 2 or more authors. By default you will only see the primary author in the book list.
-Open the menu panel and select "Booklist styles" (read the 'tip').
+Open the menu panel and select "Booklist Styles" (read the 'tip').
 If you haven't done this before, the top one is the default "Author, Series". Either long-click or use the menu button on the row (3-dots) and choose 'duplicate'. Modify the name to something that suits you. Click OK and read the 'tip'.
 Scroll down... to the setting: "Show books with multiple authors"
 Switch that ON and you get "under each owner".
 When returning to the book-list, you will now see all authors on individual rows, and that single book will appear once under each.
+
+### Track your reading progress / Read|Unread status
+
+By default you can flag books as _Read_ or _Unread_ (and set start/end dates).
+If you want to keep more details on your reading-progress you can configure individual styles to either present the _Read|Unread_ flag, or to allow you to enter a raw percentage, i.e. _0..100%*_, or a percentage based on the current and total pages, e.g. _page 56 of 345_ .
+To choose locate the switch under "Track your progress" in the Style settings.
+
+From the main book-list, you use the Book (popup) menu to quickly set _Read|Unread_ while from the Book details you get, depending on the above configuration, access to the detailed reading-progress fields. 
 
 # Filters
 
