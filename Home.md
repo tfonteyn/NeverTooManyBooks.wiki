@@ -110,7 +110,7 @@ No. The integrated [ACRA](https://www.acra.ch/) framework catches unexpected err
 - Generally the 'Log files' and 'Settings' should be enabled, but the database options disabled unless requested.
 - Tap "Save" to save it to your storage.
 - Rest assured: Any password you have in there will be *** out; the report is plain text if you want to inspect it first.
-- Next log an issue here in Github (second tab "Issues") and attach that report.
+- Next log an [issue](https://github.com/tfonteyn/NeverTooManyBooks/issues) and attach that report.
 
 
 # Maintenance (last option in the Settings)
