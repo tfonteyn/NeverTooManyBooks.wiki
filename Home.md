@@ -8,6 +8,8 @@
 
 - The lending-facility can also be enabled/disabled in the "Advanced" section.
 
+- If you're migrating from the app "Book Catalogue", please see [importing-from-book-catalogue](https://github.com/tfonteyn/NeverTooManyBooks/wiki#importing-from-book-catalogue)
+
 # Styles
 Styles are a very powerful way of customizing the main book list. Access them from the main menu panel "Booklist Styles".
 There are two types: "Built-in" and "User-defined". You cannot change a built-in Style. Instead you duplicate it, give it a custom name and edit that copy.
