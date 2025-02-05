@@ -103,7 +103,7 @@ Make sure you close NeverTooManyBooks. Go to the Android system settings, and se
 Other than (obviously) internet access to fetch book-data, you will be prompted to grant the app permission to use the camera which is needed to scan barcodes. This is all most users will need.
 
 When using the lending-functionality, there is an **optional** permission requested to access your contacts. When lending out a book, you can type in the name of the person you lend the book to, or, when granted permission, you can select from the list of your contacts.
-Keep in mind this is **only** used for this purpose, and is entirely **optional**. Please see the [the source code](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/dialogs/entities/EditLenderDialogFragment.java) for all details.
+Keep in mind this is **only** used for this purpose, and is entirely **optional**. Please see the [the source code](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/dialogs/entities/lender/EditLenderDelegate.java) for all details.
 
 ## NeverTooManyBooks contains ACRA - is this a tracker?
 
