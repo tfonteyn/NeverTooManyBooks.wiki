@@ -65,6 +65,10 @@ All search-sites support ISBN lookup; some also support 'Barcode'. The latter is
   - tap "read-start-date" to select any date; this does not affect the end-date or the status
   - tap "read-end-date" and select a date **range** "start -> finish" + the status is set to 'read'.
 
+## What is this "Is complete" flag I see on Authors and Series?
+
+It's a very simple flag you can use to indicate you have all books you want from a particular Author. Similarly for the Series: you have all books in that Series. Both will show as a double check-mark in lists allowing you to quickly view this status.
+
 ## Using the "Synchronize deleted books" option during import.
 
 Starting in 4.5.0, each time you delete a book its internal unique identifier is stored in a "deleted-books" list. This allows using 2 or more devices to properly synchronize such deletions.
