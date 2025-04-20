@@ -56,6 +56,20 @@ Filters are available from the main book list screen in the options menu.
 They are set and stored on a Bookshelf, i.o.w. different bookshelves can/will have different filters. They allow you to tune which books will be shown in the current Bookshelf list.
 You can for example set a filter to only show Books in a specified format (e.g. Hardcovers), books in a specific edition (e.g. First Edition) and many more options. Filters are always combined as a logical **AND** for now.
 
+# Identifiers
+
+Books and authors can have Identifiers assigned to them. They consist of a "key" (e.g "goodreads", "asin", ...) and a "value" (a number or alphanumeric code). They represent an id for the book/author as used by an external website. The app has about 2 dozen of them build in, but new ones can be added automatically as fetched during a book search, or manually by the user. When available, menus will show up providing "View on..." links to take you to the book/author on that site.
+<br>From "Settings" you have access to an editor for the Identifer key, name and the urls. **EDIT CAREFULLY!** The 'site' URL is informational only. The book and author url's **SHOULD NOT BE MODIFIED** unless you are absolutely sure of what you are doing. They act as direct links to a specific book/author on the site. Here is an example:
+
+    https://openlibrary.org/books/%s
+
+The "%s" is a placeholder for the actual Identifier value.
+As an example, suppose a book has an "openlibrary" identifier with value "OL26456609M", then the link becomes:
+
+    https://openlibrary.org/books/OL26456609M
+
+When in doubt, do not change them, or log an [issue](https://github.com/tfonteyn/NeverTooManyBooks/issues) and ask for advice.    
+
 # FAQ
 
 ## ISBN versus Barcode
