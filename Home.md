@@ -105,7 +105,7 @@ Secondly, it's the easiest way to sync your collection between multiple device; 
 ## Importing from Book Catalogue
 
 Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
-- Use any application (easiest on a PC/Mac with e.g. https://7-zip.org/) which can open "tar"files and save "zip" files.
+- Use any application (easiest on a PC/Mac) which can open "tar"files and save "zip" files.
 - When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
 - Preference and style files cannot be imported; don't add them (they will be ignored).
 - Import the resulting zip into NTMB; it will get recognized automatically.
