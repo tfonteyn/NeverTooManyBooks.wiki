@@ -70,6 +70,36 @@ As an example, suppose a book has an "openlibrary" identifier with value "OL2645
 
 When in doubt, do not change them, or log an [issue](https://github.com/tfonteyn/NeverTooManyBooks/issues) and ask for advice.    
 
+# Importing & Exporting
+
+## Importing from Book Catalogue
+
+Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
+- Use any application (easiest on a PC/Mac) which can open "tar"files and save "zip" files.
+- When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
+- Preference and style files cannot be imported; don't add them (they will be ignored).
+- Import the resulting zip into NTMB; it will get recognized automatically.
+
+## Importing from Goodreads
+
+Go to the Goodreads [Import/Export](https://www.goodreads.com/review/import) page and export your collection to a CSV file.
+Then simply use the standard "Import" menu option in NTMB to import that CSV file. Note that images will need to be added manually, or by using the "Update books" / "Update fields" menu options.
+
+## Using the "Synchronize deleted books" option during import.
+
+Starting in 4.5.0, each time you delete a book its internal unique identifier is stored in a "deleted-books" list. This allows using 2 or more devices to properly synchronize such deletions.
+But this also means that when you delete a book inadvertently, and restore a previous backup, it will **stay** deleted even after the import.
+To prevent this and force the import of such a deleted book, two manual steps are needed:
+- Go to "Settings", scroll to the bottom, and select "Maintenance". From the menu, select "Clear the deleted books history"
+- Go to "Import", select the file/backup you want to import, and make sure to **disable** "Synchronize deleted books" before starting the import.
+A future version will simplify this.
+
+## Why is there a manual backup option ?
+
+The data itself is backed up by the usual Android & Google services. But the cover images are excluded for the simple reason that they would likely and quickly exceed the default quotas of those backup services. Hence the need for a manual backup.
+Secondly, it's the easiest way to sync your collection between multiple device; just make a backup, and import it on the other device and vice versa.
+
+
 # FAQ
 
 ## ISBN versus Barcode
@@ -87,34 +117,6 @@ All search-sites support ISBN lookup; some also support 'Barcode'. The latter is
 ## What is this "Is complete" flag I see on Authors and Series?
 
 It's a very simple flag you can use to indicate you have all books you want from a particular Author. Similarly for the Series: you have all books in that Series. Both will show as a double check-mark in lists allowing you to quickly view this status.
-
-## Using the "Synchronize deleted books" option during import.
-
-Starting in 4.5.0, each time you delete a book its internal unique identifier is stored in a "deleted-books" list. This allows using 2 or more devices to properly synchronize such deletions.
-But this also means that when you delete a book inadvertently, and restore a previous backup, it will **stay** deleted even after the import.
-To prevent this and force the import of such a deleted book, two manual steps are needed:
-- Go to "Settings", scroll to the bottom, and select "Maintenance". From the menu, select "Clear the deleted books history"
-- Go to "Import", select the file/backup you want to import, and make sure to **disable** "Synchronize deleted books" before starting the import.
-A future version will simplify this.
-
-## Why is there a manual backup option ?
-
-The data itself is backed up by the usual Android & Google services. But the cover images are excluded for the simple reason that they would likely and quickly exceed the default quotas of those backup services. Hence the need for a manual backup.
-Secondly, it's the easiest way to sync your collection between multiple device; just make a backup, and import it on the other device and vice versa.
-
-## Importing from Book Catalogue
-
-Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
-- Use any application (easiest on a PC/Mac) which can open "tar"files and save "zip" files.
-- When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
-- Preference and style files cannot be imported; don't add them (they will be ignored).
-- Import the resulting zip into NTMB; it will get recognized automatically.
-
-### Importing from Goodreads
-
-Go to the Goodreads [Import/Export](https://www.goodreads.com/review/import) page and export your collection to a CSV file.
-Then simply use the standard "Import" menu option in NTMB to import that CSV file. Note that images will need to be added manually, or by using the "Update books" / "Update fields" menu options.
-
 
 ## Network issues
 
