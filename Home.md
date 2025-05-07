@@ -110,6 +110,12 @@ Importing a Book Catalogue "bcbk" backup file is supported after converting the 
 - Preference and style files cannot be imported; don't add them (they will be ignored).
 - Import the resulting zip into NTMB; it will get recognized automatically.
 
+### Importing from Goodreads
+
+Go to the Goodreads [Import/Export](https://www.goodreads.com/review/import) page and export your collection to a CSV file.
+Then simply use the standard "Import" menu option in NTMB to import that CSV file. Note that images will need to be added manually, or by using the "Update books" / "Update fields" menu options.
+
+
 ## Network issues
 
 - This application will make DNS lookups and use http/https to connect to internet sites. If you have any firewall, DNS (e.g. personalDNSfilter) or other blockers make sure to add this app to the permitted list.
