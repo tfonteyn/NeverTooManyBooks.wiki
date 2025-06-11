@@ -106,6 +106,10 @@ Secondly, it's the easiest way to sync your collection between multiple device; 
 
 All search-sites support ISBN lookup; some also support 'Barcode'. The latter is specifically for books where the barcode MAY be different from the ISBN (yes, this happens).
 
+## I can't add images. I tap on the "camera" icon and nothing happens.
+
+You need to long-press the icon/image, then a menu will pop-up with all options on how to add/edit/delete images. 
+
 ## Setting read-start and read-end dates.
 
 - Either on the list or the book details screen (NOT in edit-mode), tap the "read" status button and the book will be marked "read" and the end-date will be 'today'.
