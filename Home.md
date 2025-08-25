@@ -70,6 +70,20 @@ As an example, suppose a book has an "openlibrary" identifier with value "OL2645
 
 When in doubt, do not change them, or log an [issue](https://github.com/tfonteyn/NeverTooManyBooks/issues) and ask for advice.    
 
+# Barcode scanning
+
+Starting from version 7.8.0, the camera will by default use a linear zoom of 30% and has auto-focus enabled.
+For most devices this should result in faster scanning.
+
+If there is a need to tune these, you can access "Settings", scroll down to the "Edit" section, and choose "Barcode Scanner".
+Options available:
+- "Zoom Control" can be enabled, which will result in showing a slider to manually adjust the zoom while scanning.
+- "Auto-focus" can be switched off if desired.
+
+Whether you need either of these options, will depend on your device camera.
+
+
+
 # Importing & Exporting
 
 ## Importing from Book Catalogue
