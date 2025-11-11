@@ -70,6 +70,12 @@ As an example, suppose a book has an "openlibrary" identifier with value "OL2645
 
 When in doubt, do not change them, or log an [issue](https://github.com/tfonteyn/NeverTooManyBooks/issues) and ask for advice.    
 
+# Tags
+
+From "Settings" you have access to an editor for all tags used.
+It also allows you to construct rules which will automatically substitute tags with one or more other tags, or delete them from new books altogether.
+Some useful examples are builtin.
+
 # Barcode scanning
 
 Starting from version 7.8.0, the camera will by default use a linear zoom of 30% and has auto-focus enabled.
@@ -113,6 +119,22 @@ A future version will simplify this.
 The data itself is backed up by the usual Android & Google services. But the cover images are excluded for the simple reason that they would likely and quickly exceed the default quotas of those backup services. Hence the need for a manual backup.
 Secondly, it's the easiest way to sync your collection between multiple device; just make a backup, and import it on the other device and vice versa.
 
+# Data source notes
+
+Not all sources are listed here, only those which needs some clarification.
+
+## Bibliotece.pl
+
+The site is not actually listing books: i.e. paper, audio, ebook, ...
+It is listing works: a "title", which can represent multiple books.
+(This is similar to LibraryThing)
+This may cause the following fields to list more or incorrect data for _your_ specific edition.
+- Searching by title may return the wrong ISBN number.
+- There may be multiple publishers listed.
+- The publication dates may be incorrect.
+- the list of tags is the combined list of all editions. 
+  See the section on [tags](#tags) above for possible mitigations.
+- the cover image may be incorrect. Correct this manually.
 
 # FAQ
 
