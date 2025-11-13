@@ -94,11 +94,9 @@ Whether you need either of these options, will depend on your device camera.
 
 ## Importing from Book Catalogue
 
-Importing a Book Catalogue "bcbk" backup file is supported after converting the "bcbk" file (which is a "tar" archive) to a "zip" file. 
-- Use any application (easiest on a PC/Mac) which can open "tar"files and save "zip" files.
-- When zipping, make sure the "INFO.xml", "books.csv" and all cover files are at the top level of the "zip" file.
-- Preference and style files cannot be imported; don't add them (they will be ignored).
-- Import the resulting zip into NTMB; it will get recognized automatically.
+Starting from version 7.9.0 you can now import a Book Catalogue "bcbk" file without converting.
+- Simply use _Import_ from the main menu and it will get recognized automatically.
+- Preference and style files cannot be imported and will be ignored.
 
 ## Importing from Goodreads
 
