@@ -100,8 +100,9 @@ Starting from version 7.9.0 you can now import a Book Catalogue "bcbk" file with
 
 ## Importing from Goodreads
 
-Go to the Goodreads [Import/Export](https://www.goodreads.com/review/import) page and export your collection to a CSV file.
-Then simply use the standard "Import" menu option in NTMB to import that CSV file. Note that images will need to be added manually, or by using the "Update books" / "Update fields" menu options.
+- Go to the Goodreads [Import/Export](https://www.goodreads.com/review/import) page and export your collection to a CSV file.
+- Simply use _Import_ from the main menu in NTMB and select that CSV file. 
+- Note that images will need to be added manually, or by using the "Update books" / "Update fields" menu options.
 
 ## Using the "Synchronize deleted books" option during import.
 
