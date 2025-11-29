@@ -36,3 +36,27 @@
 
   - include the Day group
   - don't read two books by the same Author in the same month (and book(s) from other Authors in between)
+
+- Grouping on Series, then on Author
+
+  This is a very similar situation to the one above. The books will be sorted on:
+  - Series title
+  - Series nr
+  - Author
+  
+  Hence you might find author names repeated. If for example
+  Author A worked on book 1+3 in a series, and Author B worked on book nr 2 in a series,
+  the resulting list would look like this:
+  
+  - Series title
+    - Author A
+      - book nr 1
+    - Author B
+      - book nr 2
+    - Author A
+      - book nr 3
+  
+  The origin of this is the handling of Series and Series-Number as one group.
+  This may be changed in a future version. If you would like this done, 
+  log an [issue](https://github.com/tfonteyn/NeverTooManyBooks/issues).
+  It's likely quite a bit of work, so please don't ask this on a whim.
