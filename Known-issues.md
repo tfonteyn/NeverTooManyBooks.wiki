@@ -1,10 +1,21 @@
 ### Known issues
 
-- The node-management, i.e. storing the tree-state of the nodes in the book-list is by design not foolproof. The nodes 'expanded' flag WILL get out of sync with  the display from time to time. There are no plans to fix this for now as the foolproof solution would take far to much disk space. This will auto-correct if you tap a row once or twice (or use the "Clear the node state" in the options menu on the bookshelf and styles edit screens.)
+- [Node-management](#node-management)
+- [Grouping on dates](#grouping-on-dates)
+- [Grouping on Series, then on Author](#grouping-on-series-then-on-author)
+---
+#### Node-management
+Storing the tree-state of the nodes in the book-list is by design not foolproof.
+The nodes 'expanded' flag WILL get out of sync with  the display from time to time.
+There are no plans to fix this for now as the foolproof solution would take far to much disk space.
+This will auto-correct if you tap a row once or twice (or use the "Clear the node state" 
+in the options menu on the bookshelf and styles edit screens.)
 
-- Grouping on dates, e.g. on "Year-Read, Month-Read, Author".
+#### Grouping on dates
+e.g. on "Year-Read, Month-Read, Author".
 
-  If you read 3 books that month, first one by Author A, then one by Author B, then another by Author A, they will show up as:
+  If you read 3 books that month, first one by Author A, then one by Author B, 
+  then another by Author A, they will show up as:
 
   - year
     - month
@@ -15,7 +26,8 @@
         - A 2
             - title 1
 
-  So you get duplicate Author entries each showing the total (2) of books you read that month of that Author.
+  So you get duplicate Author entries each showing the total (2) of books you
+  read that month of that Author.
   This is due to the sorting on the date-read which **includes** the day.
   If you added "Day-Read" to the grouping you would get:
 
@@ -37,16 +49,14 @@
   - include the Day group
   - don't read two books by the same Author in the same month (and book(s) from other Authors in between)
 
-- Grouping on Series, then on Author
+#### Grouping on Series, then on Author
 
   This is a very similar situation to the one above. The books will be sorted on:
   - Series title
   - Series nr
   - Author
   
-  Hence you might find author names repeated. If for example
-  Author A worked on book 1+3 in a series, and Author B worked on book nr 2 in a series,
-  the resulting list would look like this:
+  Hence you might find author names repeated. If for example Author A worked on book 1+3 in a series, and Author B worked on book nr 2 in a series, the resulting list would look like this:
   
   - Series title
     - Author A
