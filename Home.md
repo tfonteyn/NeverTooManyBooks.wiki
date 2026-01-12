@@ -39,8 +39,6 @@ When returning to the book-list, you will now see all authors on individual rows
 
 ### Sorting by field on the book-level
 In the style settings, under "List", the option "Sorting" allows flexible asc/desc sorting on a per-field basis. This allows books to be custom sorted within the style-group they belong to.
-There is an important fact to remember though: any fields you sort on, **must** also be (manually) enabled in the setting "Book Details shown in the list".
-This may become an automatic setting in a future version.
 
 ### Track your reading progress / Read|Unread status
 
