@@ -7,8 +7,8 @@
 #### Node-management
 Storing the tree-state of the nodes in the book-list is by design not foolproof.
 The nodes 'expanded' flag WILL get out of sync with  the display from time to time.
-There are no plans to fix this for now as the foolproof solution would take far to much disk space.
-This will auto-correct if you tap a row once or twice (or use the "Clear the node state" 
+There are no plans to fix this for now as the foolproof solution would take far too much disk space.
+This will autocorrect if you tap a row once or twice (or use the "Clear the node state" 
 in the options menu on the bookshelf and styles edit screens.)
 
 #### Grouping on dates
@@ -47,7 +47,8 @@ e.g. on "Year-Read, Month-Read, Author".
   You can either:
 
   - include the Day group
-  - don't read two books by the same Author in the same month (and book(s) from other Authors in between)
+  - don't read two books by the same Author in the same month (and book(s) from other
+    Authors in between)
 
 #### Grouping on Series, then on Author
 
@@ -56,7 +57,9 @@ e.g. on "Year-Read, Month-Read, Author".
   - Series nr
   - Author
   
-  Hence you might find author names repeated. If for example Author A worked on book 1+3 in a series, and Author B worked on book nr 2 in a series, the resulting list would look like this:
+  Hence, you might find author names repeated. If for example Author A worked 
+  on book 1+3 in a series, and Author B worked on book nr 2 in a series, the resulting
+  list would look like this:
   
   - Series title
     - Author A
