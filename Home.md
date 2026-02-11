@@ -41,8 +41,10 @@ The menu provides an option to enable/disable and re-order the sites you want to
 see above in First-time-users as well. 
 
 It also provides an option to import a text-file with ISBNs.
-The format of the file should be one ISBN code on a line. You can import as many as you like
-in one go, but they will be put in the queue and searches started for all of them.
+The file can contain one or more lines: each line can have a single ISBN, 
+or a comma-separated list of ISBNs.
+You can import as many as you like in one go, but they will be put in the
+queue and searches started for all of them.
 It is **strongly** advised to limit such imports to for example 20 ISBNs at a time, so to not
 overload the websites you're searching on.
 
