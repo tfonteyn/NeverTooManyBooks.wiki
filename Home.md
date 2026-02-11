@@ -18,6 +18,48 @@
 - If you're migrating from the app "Book Catalogue", please see
   [importing-from-book-catalogue](https://github.com/tfonteyn/NeverTooManyBooks/wiki#importing-from-book-catalogue)
 
+# Searching
+You can start a search for a book by tapping the main "Add" (Plus-sign) button. 
+A menu will pop up with these choices:
+1. _Add Manually_
+   → add your book by typing in all the details yourself.
+2. _Search by title_
+   → fill in title, author, keywords on a search-form.
+3. _Search by ISBN_
+   → enter an ISBN and search for it
+4. _Scan Barcodes in batch_
+   → scan barcodes of books one after the other. Searches are queued,
+   and done in the background. The results are shown in the queue for user processing
+   when done.
+5. _Scan a barcode_
+   → the same as option 4, but a single book at time.
+
+The last 3 options use the same search form and switching from one mode to another is 
+just a matter of tapping a menu button on that form.
+
+The menu provides an option to enable/disable and re-order the sites you want to search;
+see above in First-time-users as well. 
+
+It also provides an option to import a text-file with ISBNs.
+The format of the file should be one ISBN code on a line. You can import as many as you like
+in one go, but they will be put in the queue and searches started for all of them.
+It is **strongly** advised to limit such imports to for example 20 ISBNs at a time, so to not
+overload the websites you're searching on.
+
+For advanced users there is another option which can be enabled in the settings.
+Select _settings_ from the main menu, and scroll down to the _Advanced_ section.
+There you find _Allow editing website book id_ which can be enabled.
+- The main "Add" button gets another option to search by _Website book id_ (i.e. the _Identifier_).
+  On the new search form, you select the site you want to search and enter the
+  (proprietary) book id for that website. Those ids/identifiers are often documented on the sites
+  or can be derived from the URL of a book on that site. For example on Amazon,
+  it's the ASIN code; OpenLibrary: the 'OL...' number etc...
+- When editing a book, you get a new tab where you can edit those identifiers manually
+  if required.
+Warning: using the wrong identifier for a site may cause the site to block you temporarily
+or permanently. Hence, please make sure to take care: __advanced users__ who know what 
+they are doing only.
+
 # Styles
 Styles are a very powerful way of customising the main book list. Access them from
 the main menu panel "Booklist Styles". There are two types: "Built-in" and "User-defined".
