@@ -66,10 +66,10 @@ they are doing only.
 
 The searches in the queue from _Scan Barcodes in batch_ are colour coded:
 - Initially no colour: there is no result for the search yet.
-- <span style="background-color: green; color: white; padding: 0px 8px; border-radius: 10px;">Green</span>: fully successful, all sites responded. There is a book/result available.
-- <span style="background-color: orange; color: white; padding: 0px 8px; border-radius: 10px;">Orange</span>: there have been errors from some sites, but other sites responded.
+- $\color{green}{\text{Green}}$: fully successful, all sites responded. There is a book/result available.
+- $\color{orange}{\text{Orange}}$: there have been errors from some sites, but other sites responded.
   There is a book/result available, but it might be lacking some data.
-- <span style="background-color: red; color: white; padding: 0px 8px; border-radius: 10px;">Red</span>: none of the sites returned any valid data. There is no book/result available.
+- $\color{red}{\text{Red}}$: none of the sites returned any valid data. There is no book/result available.
 
 # Styles
 Styles are a very powerful way of customising the main book list. Access them from
