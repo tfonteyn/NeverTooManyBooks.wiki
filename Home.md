@@ -62,6 +62,15 @@ Warning: using the wrong identifier for a site may cause the site to block you t
 or permanently. Hence, please make sure to take care: __advanced users__ who know what 
 they are doing only.
 
+### Queued searches
+
+The searches in the queue from _Scan Barcodes in batch_ are colour coded:
+- Initially no colour: there is no result for the search yet.
+- $\color{green}{\text{Green}}$: fully successful, all sites responded. There is a book/result available.
+- $\color{orange}{\text{Orange}}$: there have been errors from some sites, but other sites responded.
+  There is a book/result available, but it might be lacking some data.
+- $\color{red}{\text{Red}}$: none of the sites returned any valid data. There is no book/result available.
+
 # Styles
 Styles are a very powerful way of customising the main book list. Access them from
 the main menu panel "Booklist Styles". There are two types: "Built-in" and "User-defined".
