@@ -269,6 +269,20 @@ It's a very simple flag you can use to indicate you have all books you want
 from a particular Author. Similarly, for the Series: you have all books in that Series.
 Both will show as a double check-mark in lists allowing you to quickly view this status.
 
+## The "Print run" field.
+
+"Print run" is used for holding info about limited editions. Things like:
+- "Limited edition of 220 copies",
+- "200 signed + 800 unsigned"
+
+The only websites which currently give structured info for that field are:
+- lastdodo.be + stripinfo.be : EU comics
+- databazeknih.cz: Czech/Slovak books.
+
+There are of course some sites which provide it in their "notes" field (like isfdb.org) but 
+then it ends up in the general description field.
+So unless you get book info from those sites, the field is unused.
+
 ## Network issues
 
 - This application will make DNS lookups and use http/https to connect to internet sites. 
