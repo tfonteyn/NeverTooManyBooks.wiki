@@ -41,6 +41,7 @@ A more or less standard systemd service file for calibre: `calibre-server.servic
         --ssl-keyfile=/opt/ssl-setup/192.168.0.202.key.pem \
         --ssl-certfile=/opt/ssl-setup/192.168.0.202.cert-chain.pem \
         --log=/home/calibre/log/server.log \
+        --access-log=/home/calibre/log/access.log \
         "/home/calibre/library"
 
     [Install]
