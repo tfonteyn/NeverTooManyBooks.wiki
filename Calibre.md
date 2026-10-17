@@ -6,17 +6,15 @@ the Library to a Bookshelf. Optionally set a download folder. A menu entry on th
 provides synchronisation control. You will need to restart the app to make this menu item visible.
 
 ### Virtual Libraries on Calibre
-This option will be replaced by a standard Calibre plugin in the next NTMB release.
 
-~~To install the optional code into CCS which provides Virtual Library support, see 
-[Calibre AJAX extension](https://github.com/tfonteyn/NeverTooManyBooks/blob/dev/app/src/main/java/com/hardbacknutter/nevertoomanybooks/sync/calibre/ajax_additions.py).
-If your CCS is running on Linux then it's straightforward. If you're using the CCS binary
-on Windows you will need to either run the development CCS or do the compilation manually. 
-Both are [documented](https://manual.calibre-ebook.com/develop.html) 
-but are not suited for casual users.
-My advice is to run your CCS on a raspberry-pi (or similar NAS devices).
-Note that this has become partially obsolete as the same functionality can be organised by
-applying filters on the book-list. Use what suits you best.~~
+There is now an optional Calibre plugin (on the release pages) 
+available which replaces the old extension code.
+
+Simply install it as any other Calibre plugin. Calibre 9.12.0 or higher is required.
+
+It's optional, but provides:
+- support for Virtual Libraries; mapped to NTMB Bookshelves.
+- performance improvement during synchronisation.
 
 ### Creating a self-signed CA and server certificate
 

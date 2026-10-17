@@ -242,6 +242,22 @@ This may cause the following fields to list more or incorrect data for _your_ sp
   See the section on [tags](#tags) above for possible mitigations.
 - the cover image may be incorrect. Correct this manually.
 
+## LibraryThing
+
+The site will show up in the settings for "Alt. Ed.", i.e. "Alternative Editions".
+These allow fetching alternative ISNB's for a book and can be used to select covers
+from different editions.
+Registration is however mandatory if you want to use it; otherwise the site will simply be disabled.
+The app will provide the full instructions on how to do this.
+
+## GoogleBooks
+
+The site will frequently not be available due to a "quota exceeded" error as the daily quota
+is shared among all users (app independent, this is the site itself).
+Registration (optional!) will allow you to get a personal key/quota.
+This is however optional; your choice. The app will provide the full instructions on how to do this.
+
+
 # FAQ
 
 ## ISBN versus Barcode
