@@ -3,12 +3,12 @@ By default, synchronisation with a
 [Calibre Content Server (CCS)](https://manual.calibre-ebook.com/server.html) 
 is with the main Calibre Library. Simply set up the connection details in settings and map 
 the Library to a Bookshelf. Optionally set a download folder. A menu entry on the main menu 
-provides synchronisation control. You will need to restart the app to make this menu item visible.
+provides synchronisation control.
 
 ### Virtual Libraries on Calibre
 
-There is now an optional Calibre plugin (on the release pages) 
-available which replaces the old extension code.
+There is an optional Calibre plugin available (on the release page) 
+which replaces the old extension code.
 
 Simply install it as any other Calibre plugin. Calibre 9.12.0 or higher is required.
 
@@ -23,7 +23,7 @@ commands should work equally well on Windows. If you have any problems, feel fre
 
 ```bash
 # Generate a self-signed CA certificate
-# name: "ca" -> pick anything you like, for home use this does not matter
+# "/CN=ca": "ca" -> pick anything you like, for home use this does not matter
 # Public Key: 4096-bit RSA key
 # Valid for 10 years
 
